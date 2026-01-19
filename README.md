@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+![1000276281](https://github.com/user-attachments/assets/efc9dedc-c354-4fc2-a0cf-7d163832f9b4)
 <!--
 **Rehan1545/Rehan1545** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
